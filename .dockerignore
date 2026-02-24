@@ -1,0 +1,9 @@
+# Ignore unnecessary files in Railway builds
+node_modules
+.tinyclaw
+*.log
+.DS_Store
+.env
+.env.local
+dist
+build
